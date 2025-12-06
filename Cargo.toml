@@ -1,0 +1,23 @@
+[package]
+name = "ada-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+# Core library - start with browserless, add learning-mode when needed
+ada-core = { path = "../ada-core", features = ["browserless"] }
+
+# CLI
+clap = { version = "4.4", features = ["derive"] }
+
+# Async runtime
+tokio = { workspace = true }
+
+# Error handling
+anyhow = { workspace = true }
+
+# Logging
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
